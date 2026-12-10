@@ -1,0 +1,12 @@
+# Copiar para vigia.toml. Cada bloco [[leitura]] e um sensor lido periodicamente.
+
+[[leitura]]
+conector = "urutu-sei"
+sensor = "processos_recebidos"
+intervalo_minutos = 30
+
+[[leitura]]
+conector = "riobaldo-literatura"
+sensor = "literatura_openalex"
+intervalo_minutos = 1440
+argumentos = { consulta = "viable system model public administration", ano_minimo = 2024, limite = 20 }

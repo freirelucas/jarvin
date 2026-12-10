@@ -1,0 +1,190 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "ipea": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "DeepSeek (servidor do Ipea)",
+      "options": {
+        "baseURL": "{env:JARVIN_LLM_URL}",
+        "apiKey": "{env:JARVIN_LLM_CHAVE}"
+      },
+      "models": {
+        "deepseek": {
+          "name": "DeepSeek (Ipea)"
+        }
+      }
+    }
+  },
+  "model": "ipea/deepseek",
+  "instructions": [
+    "docs/03-seguranca-e-sigilo.md"
+  ],
+  "mcp": {
+    "urutu-sei": {
+      "type": "local",
+      "command": [
+        "uv",
+        "run",
+        "jarvin",
+        "servidor",
+        "urutu-sei"
+      ],
+      "enabled": true,
+      "environment": {
+        "JARVIN_DADOS": "{env:JARVIN_DADOS}",
+        "JARVIN_SIMULACAO": "{env:JARVIN_SIMULACAO}",
+        "JARVIN_PERMITIR_RESTRITOS": "{env:JARVIN_PERMITIR_RESTRITOS}",
+        "SEI_URL": "{env:SEI_URL}",
+        "SEI_USUARIO": "{env:SEI_USUARIO}",
+        "SEI_SENHA": "{env:SEI_SENHA}",
+        "SEI_ORGAO": "{env:SEI_ORGAO}"
+      }
+    },
+    "urutu-sougov": {
+      "type": "local",
+      "command": [
+        "uv",
+        "run",
+        "jarvin",
+        "servidor",
+        "urutu-sougov"
+      ],
+      "enabled": true,
+      "environment": {
+        "JARVIN_DADOS": "{env:JARVIN_DADOS}",
+        "JARVIN_SIMULACAO": "{env:JARVIN_SIMULACAO}",
+        "JARVIN_PERMITIR_RESTRITOS": "{env:JARVIN_PERMITIR_RESTRITOS}"
+      }
+    },
+    "urutu-petrvs": {
+      "type": "local",
+      "command": [
+        "uv",
+        "run",
+        "jarvin",
+        "servidor",
+        "urutu-petrvs"
+      ],
+      "enabled": false,
+      "environment": {
+        "JARVIN_DADOS": "{env:JARVIN_DADOS}",
+        "JARVIN_SIMULACAO": "{env:JARVIN_SIMULACAO}",
+        "JARVIN_PERMITIR_RESTRITOS": "{env:JARVIN_PERMITIR_RESTRITOS}"
+      }
+    },
+    "urutu-passagens": {
+      "type": "local",
+      "command": [
+        "uv",
+        "run",
+        "jarvin",
+        "servidor",
+        "urutu-passagens"
+      ],
+      "enabled": false,
+      "environment": {
+        "JARVIN_DADOS": "{env:JARVIN_DADOS}",
+        "JARVIN_SIMULACAO": "{env:JARVIN_SIMULACAO}",
+        "JARVIN_PERMITIR_RESTRITOS": "{env:JARVIN_PERMITIR_RESTRITOS}"
+      }
+    },
+    "urutu-agendas": {
+      "type": "local",
+      "command": [
+        "uv",
+        "run",
+        "jarvin",
+        "servidor",
+        "urutu-agendas"
+      ],
+      "enabled": false,
+      "environment": {
+        "JARVIN_DADOS": "{env:JARVIN_DADOS}",
+        "JARVIN_SIMULACAO": "{env:JARVIN_SIMULACAO}",
+        "JARVIN_PERMITIR_RESTRITOS": "{env:JARVIN_PERMITIR_RESTRITOS}"
+      }
+    },
+    "urutu-bolsas": {
+      "type": "local",
+      "command": [
+        "uv",
+        "run",
+        "jarvin",
+        "servidor",
+        "urutu-bolsas"
+      ],
+      "enabled": false,
+      "environment": {
+        "JARVIN_DADOS": "{env:JARVIN_DADOS}",
+        "JARVIN_SIMULACAO": "{env:JARVIN_SIMULACAO}",
+        "JARVIN_PERMITIR_RESTRITOS": "{env:JARVIN_PERMITIR_RESTRITOS}"
+      }
+    },
+    "riobaldo-literatura": {
+      "type": "local",
+      "command": [
+        "uv",
+        "run",
+        "jarvin",
+        "servidor",
+        "riobaldo-literatura"
+      ],
+      "enabled": true,
+      "environment": {
+        "JARVIN_DADOS": "{env:JARVIN_DADOS}",
+        "JARVIN_SIMULACAO": "{env:JARVIN_SIMULACAO}",
+        "JARVIN_PERMITIR_RESTRITOS": "{env:JARVIN_PERMITIR_RESTRITOS}",
+        "OPENALEX_EMAIL": "{env:OPENALEX_EMAIL}",
+        "OPENALEX_CHAVE": "{env:OPENALEX_CHAVE}"
+      }
+    },
+    "riobaldo-dados": {
+      "type": "local",
+      "command": [
+        "uv",
+        "run",
+        "jarvin",
+        "servidor",
+        "riobaldo-dados"
+      ],
+      "enabled": true,
+      "environment": {
+        "JARVIN_DADOS": "{env:JARVIN_DADOS}",
+        "JARVIN_SIMULACAO": "{env:JARVIN_SIMULACAO}",
+        "JARVIN_PERMITIR_RESTRITOS": "{env:JARVIN_PERMITIR_RESTRITOS}"
+      }
+    },
+    "lida-git": {
+      "type": "local",
+      "command": [
+        "uv",
+        "run",
+        "jarvin",
+        "servidor",
+        "lida-git"
+      ],
+      "enabled": false,
+      "environment": {
+        "JARVIN_DADOS": "{env:JARVIN_DADOS}",
+        "JARVIN_SIMULACAO": "{env:JARVIN_SIMULACAO}",
+        "JARVIN_PERMITIR_RESTRITOS": "{env:JARVIN_PERMITIR_RESTRITOS}"
+      }
+    }
+  },
+  "permission": {
+    "edit": "ask",
+    "bash": {
+      "*": "ask",
+      "uv run pytest*": "allow",
+      "git status*": "allow",
+      "git diff*": "allow",
+      "jarvin minutas aprovar*": "deny"
+    },
+    "webfetch": "ask",
+    "*_sensor_*": "allow",
+    "*_efetor_propor_*": "ask",
+    "*_efetor_executar": "ask",
+    "*_efetor_consultar_minuta": "allow"
+  },
+  "default_agent": "jarvin"
+}

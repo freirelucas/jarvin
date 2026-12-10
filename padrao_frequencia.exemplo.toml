@@ -1,0 +1,7 @@
+# Copiar para $JARVIN_DADOS/padrao_frequencia.toml (fora do repositório) e preencher.
+# O Jarvin aplica este padrão às datas do mês; você aprova a minuta, ele lança e avisa para você assinar.
+
+dias_semana = ""   # ex.: "seg,ter"
+codigo_de   = ""   # ocorrência a inativar, como aparece no SouGov
+codigo_para = ""   # ocorrência a informar
+texto       = ""   # motivo da inativação e justificativa da nova ocorrência

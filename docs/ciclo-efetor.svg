@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Ciclo de um efetor</title>
+<desc id="d">Propor, registrar minuta, aprovação humana no terminal, execução e conferência na auditoria.</desc>
+<defs><marker id="ponta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#5b6472"/></marker></defs>
+<rect x="0" y="0" width="1200" height="250" rx="18" fill="#ffffff" stroke="none" />
+<text x="48" y="52" font-size="22" font-weight="700" fill="#1b2430" text-anchor="start">Ciclo de um efetor</text>
+<text x="48" y="78" font-size="14" font-weight="400" fill="#5b6472" text-anchor="start">Nenhuma escrita em sistema acontece sem passar pela pessoa</text>
+<rect x="48" y="104" width="200" height="84" rx="12" fill="#f4f5f7" stroke="#d7dbe0" />
+<text x="66" y="138" font-size="17" font-weight="700" fill="#1b2430" text-anchor="start">1  Propor</text>
+<text x="66" y="164" font-size="12" font-weight="400" fill="#5b6472" text-anchor="start">o modelo propõe a ação</text>
+<line x1="250" y1="146" x2="272" y2="146" stroke="#5b6472" stroke-width="1.6" marker-end="url(#ponta)"/>
+<rect x="274" y="104" width="200" height="84" rx="12" fill="#f4f5f7" stroke="#d7dbe0" />
+<text x="292" y="138" font-size="17" font-weight="700" fill="#1b2430" text-anchor="start">2  Minuta</text>
+<text x="292" y="164" font-size="12" font-weight="400" fill="#5b6472" text-anchor="start">parâmetros e justificativa</text>
+<line x1="476" y1="146" x2="498" y2="146" stroke="#5b6472" stroke-width="1.6" marker-end="url(#ponta)"/>
+<rect x="500" y="104" width="200" height="84" rx="12" fill="#9a4a12" stroke="#9a4a12" />
+<text x="518" y="138" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">3  Aprovar</text>
+<text x="518" y="164" font-size="12" font-weight="400" fill="#f3dcc4" text-anchor="start">pessoa, no terminal</text>
+<line x1="702" y1="146" x2="724" y2="146" stroke="#5b6472" stroke-width="1.6" marker-end="url(#ponta)"/>
+<rect x="726" y="104" width="200" height="84" rx="12" fill="#f4f5f7" stroke="#d7dbe0" />
+<text x="744" y="138" font-size="17" font-weight="700" fill="#1b2430" text-anchor="start">4  Executar</text>
+<text x="744" y="164" font-size="12" font-weight="400" fill="#5b6472" text-anchor="start">simulado por padrão</text>
+<line x1="928" y1="146" x2="950" y2="146" stroke="#5b6472" stroke-width="1.6" marker-end="url(#ponta)"/>
+<rect x="952" y="104" width="200" height="84" rx="12" fill="#f4f5f7" stroke="#d7dbe0" />
+<text x="970" y="138" font-size="17" font-weight="700" fill="#1b2430" text-anchor="start">5  Conferir</text>
+<text x="970" y="164" font-size="12" font-weight="400" fill="#5b6472" text-anchor="start">auditoria e releitura</text>
+<text x="48" y="222" font-size="13" font-weight="400" fill="#5b6472" text-anchor="start">Sem aprovação, efetor_executar recusa. Minuta vence em 24 horas. O modelo não tem ferramenta para aprovar.</text>
+</svg>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" width="1200" height="860" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Arquitetura do Jarvin</title>
+<desc id="d">A pessoa usa o OpenCode com o DeepSeek do Ipea; o Jarvin é a porta de entrada e encaminha para três frentes (Urutu-Branco, Riobaldo e da Lida), todas sobre o mesmo núcleo de minutas, auditoria e vigia.</desc>
+<defs><marker id="ponta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#5b6472"/></marker></defs>
+<rect x="0" y="0" width="1200" height="860" rx="18" fill="#ffffff" stroke="none" />
+<text x="48" y="58" font-size="30" font-weight="700" fill="#1b2430" text-anchor="start">Jarvin</text>
+<text x="160" y="58" font-size="30" font-weight="300" fill="#5b6472" text-anchor="start">arquitetura</text>
+<text x="48" y="86" font-size="15" font-weight="400" fill="#5b6472" text-anchor="start">Porta de entrada e arquitetura base, com três frentes de trabalho sobre o mesmo núcleo</text>
+<rect x="48" y="116" width="180" height="64" rx="12" fill="#f4f5f7" stroke="#d7dbe0" />
+<text x="138" y="145" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle">Pessoa</text>
+<text x="138" y="165" font-size="12" font-weight="400" fill="#5b6472" text-anchor="middle">pesquisador do Ipea</text>
+<rect x="268" y="116" width="360" height="64" rx="12" fill="#f4f5f7" stroke="#d7dbe0" />
+<text x="448" y="145" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle">OpenCode</text>
+<text x="448" y="165" font-size="12" font-weight="400" fill="#5b6472" text-anchor="middle">modelo DeepSeek no servidor do Ipea</text>
+<rect x="668" y="116" width="484" height="64" rx="12" fill="#1b2430" stroke="#1b2430" />
+<text x="910" y="145" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Jarvin — porta de entrada</text>
+<text x="910" y="165" font-size="12" font-weight="400" fill="#c9d1db" text-anchor="middle">o agente jarvin entende o pedido e encaminha</text>
+<line x1="228" y1="148" x2="264" y2="148" stroke="#5b6472" stroke-width="1.6" marker-end="url(#ponta)"/>
+<line x1="628" y1="148" x2="664" y2="148" stroke="#5b6472" stroke-width="1.6" marker-end="url(#ponta)"/>
+<path d="M910 180 V200 M224 200 H976" stroke="#5b6472" stroke-width="1.6" fill="none"/>
+<line x1="224" y1="200" x2="224" y2="226" stroke="#5b6472" stroke-width="1.6" marker-end="url(#ponta)"/>
+<line x1="600" y1="200" x2="600" y2="226" stroke="#5b6472" stroke-width="1.6" marker-end="url(#ponta)"/>
+<line x1="976" y1="200" x2="976" y2="226" stroke="#5b6472" stroke-width="1.6" marker-end="url(#ponta)"/>
+<rect x="48" y="230" width="352" height="404" rx="14" fill="#fbf1e6" stroke="#f3dcc4" />
+<path d="M48 244 a14 14 0 0 1 14 -14 H386 a14 14 0 0 1 14 14 V292 H48 z" fill="#9a4a12"/>
+<text x="68" y="260" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Jarvin Urutu-Branco</text>
+<text x="68" y="280" font-size="13" font-weight="400" fill="#ffffffcc" text-anchor="start">funções administrativas</text>
+<circle cx="76" cy="317" r="5" fill="#d97706"/>
+<text x="92" y="322" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">SEI — processos e minutas</text>
+<circle cx="76" cy="350" r="5" fill="#15803d"/>
+<text x="92" y="355" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">SouGov — ficha de frequência</text>
+<circle cx="76" cy="383" r="5" fill="none" stroke="#9aa1ab" stroke-width="1.6"/>
+<text x="92" y="388" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Petrvs — plano de trabalho do PGD</text>
+<circle cx="76" cy="416" r="5" fill="none" stroke="#9aa1ab" stroke-width="1.6"/>
+<text x="92" y="421" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Diárias e passagens</text>
+<circle cx="76" cy="449" r="5" fill="none" stroke="#9aa1ab" stroke-width="1.6"/>
+<text x="92" y="454" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Agendas</text>
+<circle cx="76" cy="482" r="5" fill="none" stroke="#9aa1ab" stroke-width="1.6"/>
+<text x="92" y="487" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">SISBOLSAS — bolsas</text>
+<line x1="68" y1="590" x2="380" y2="590" stroke="#f3dcc4"/>
+<text x="68" y="616" font-size="13" font-weight="600" fill="#9a4a12" text-anchor="start">Toda escrita é minuta aprovada por pessoa</text>
+<rect x="424" y="230" width="352" height="404" rx="14" fill="#e8f4f1" stroke="#c7e6df" />
+<path d="M424 244 a14 14 0 0 1 14 -14 H762 a14 14 0 0 1 14 14 V292 H424 z" fill="#0f5e57"/>
+<text x="444" y="260" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Jarvin Riobaldo</text>
+<text x="444" y="280" font-size="13" font-weight="400" fill="#ffffffcc" text-anchor="start">funções de pesquisa</text>
+<circle cx="452" cy="317" r="5" fill="#15803d"/>
+<text x="468" y="322" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">OpenAlex — busca e radar de temas</text>
+<circle cx="452" cy="350" r="5" fill="#15803d"/>
+<text x="468" y="355" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Corpus local (BM25)</text>
+<circle cx="452" cy="383" r="5" fill="#d97706"/>
+<text x="468" y="388" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Ipeadata e SIDRA</text>
+<circle cx="452" cy="416" r="5" fill="#d97706"/>
+<text x="468" y="421" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">SIORG — estrutura dos órgãos</text>
+<circle cx="452" cy="449" r="5" fill="#d97706"/>
+<text x="468" y="454" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Compras públicas (PNCP)</text>
+<circle cx="452" cy="482" r="5" fill="#d97706"/>
+<text x="468" y="487" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Pessoal, planos e programas</text>
+<circle cx="452" cy="515" r="5" fill="#d97706"/>
+<text x="468" y="520" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Catálogo de Políticas Públicas</text>
+<circle cx="452" cy="548" r="5" fill="#d97706"/>
+<text x="468" y="553" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Produção do Ipea, TEDs, e-Agendas</text>
+<line x1="444" y1="590" x2="756" y2="590" stroke="#c7e6df"/>
+<text x="444" y="616" font-size="13" font-weight="600" fill="#0f5e57" text-anchor="start">Toda afirmação com fonte verificável</text>
+<rect x="800" y="230" width="352" height="404" rx="14" fill="#f1ecfa" stroke="#ddd2f2" />
+<path d="M800 244 a14 14 0 0 1 14 -14 H1138 a14 14 0 0 1 14 14 V292 H800 z" fill="#4c2a85"/>
+<text x="820" y="260" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Jarvin da Lida</text>
+<text x="820" y="280" font-size="13" font-weight="400" fill="#ffffffcc" text-anchor="start">desenvolve o próprio Jarvin</text>
+<circle cx="828" cy="317" r="5" fill="#15803d"/>
+<text x="844" y="322" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Agente lida (OpenCode)</text>
+<circle cx="828" cy="350" r="5" fill="#15803d"/>
+<text x="844" y="355" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Skills e comandos</text>
+<circle cx="828" cy="383" r="5" fill="#15803d"/>
+<text x="844" y="388" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Catálogo de sensores e efetores</text>
+<circle cx="828" cy="416" r="5" fill="#2563eb"/>
+<text x="844" y="421" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">legado/: 49 módulos herdados</text>
+<circle cx="828" cy="449" r="5" fill="none" stroke="#9aa1ab" stroke-width="1.6"/>
+<text x="844" y="454" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Git — questões e integração</text>
+<circle cx="828" cy="482" r="5" fill="#15803d"/>
+<text x="844" y="487" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Testes sem rede</text>
+<line x1="820" y1="590" x2="1132" y2="590" stroke="#ddd2f2"/>
+<text x="820" y="616" font-size="13" font-weight="600" fill="#4c2a85" text-anchor="start">Melhora as três frentes, com testes</text>
+<line x1="224" y1="636" x2="224" y2="666" stroke="#5b6472" stroke-width="1.6" marker-end="url(#ponta)"/>
+<line x1="600" y1="636" x2="600" y2="666" stroke="#5b6472" stroke-width="1.6" marker-end="url(#ponta)"/>
+<line x1="976" y1="636" x2="976" y2="666" stroke="#5b6472" stroke-width="1.6" marker-end="url(#ponta)"/>
+<rect x="48" y="670" width="1104" height="120" rx="14" fill="#f4f5f7" stroke="#d7dbe0" />
+<text x="68" y="700" font-size="16" font-weight="700" fill="#1b2430" text-anchor="start">Núcleo — arquitetura base</text>
+<text x="1132" y="700" font-size="12" font-weight="400" fill="#5b6472" text-anchor="end">src/jarvin/nucleo · registro.py · vigia/</text>
+<rect x="68" y="716" width="197" height="56" rx="10" fill="#ffffff" stroke="#d7dbe0" />
+<text x="166" y="740" font-size="14" font-weight="600" fill="#1b2430" text-anchor="middle">Contrato</text>
+<text x="166" y="759" font-size="12" font-weight="400" fill="#5b6472" text-anchor="middle">sensor e efetor</text>
+<rect x="281" y="716" width="197" height="56" rx="10" fill="#ffffff" stroke="#d7dbe0" />
+<text x="379" y="740" font-size="14" font-weight="600" fill="#1b2430" text-anchor="middle">Minutas</text>
+<text x="379" y="759" font-size="12" font-weight="400" fill="#5b6472" text-anchor="middle">aprovação humana</text>
+<rect x="494" y="716" width="197" height="56" rx="10" fill="#ffffff" stroke="#d7dbe0" />
+<text x="592" y="740" font-size="14" font-weight="600" fill="#1b2430" text-anchor="middle">Auditoria</text>
+<text x="592" y="759" font-size="12" font-weight="400" fill="#5b6472" text-anchor="middle">cadeia de hashes</text>
+<rect x="707" y="716" width="197" height="56" rx="10" fill="#ffffff" stroke="#d7dbe0" />
+<text x="805" y="740" font-size="14" font-weight="600" fill="#1b2430" text-anchor="middle">Vigia</text>
+<text x="805" y="759" font-size="12" font-weight="400" fill="#5b6472" text-anchor="middle">leitura agendada</text>
+<rect x="920" y="716" width="197" height="56" rx="10" fill="#ffffff" stroke="#d7dbe0" />
+<text x="1018" y="740" font-size="14" font-weight="600" fill="#1b2430" text-anchor="middle">Registro</text>
+<text x="1018" y="759" font-size="12" font-weight="400" fill="#5b6472" text-anchor="middle">servidores MCP</text>
+<circle cx="54" cy="824" r="5" fill="#15803d"/>
+<text x="66" y="829" font-size="13" font-weight="400" fill="#5b6472" text-anchor="start">implementado</text>
+<circle cx="204" cy="824" r="5" fill="#d97706"/>
+<text x="216" y="829" font-size="13" font-weight="400" fill="#5b6472" text-anchor="start">esboço</text>
+<circle cx="354" cy="824" r="5" fill="none" stroke="#9aa1ab" stroke-width="1.6"/>
+<text x="366" y="829" font-size="13" font-weight="400" fill="#5b6472" text-anchor="start">placeholder</text>
+<circle cx="504" cy="824" r="5" fill="#2563eb"/>
+<text x="516" y="829" font-size="13" font-weight="400" fill="#5b6472" text-anchor="start">herdado</text>
+<text x="1152" y="829" font-size="13" font-weight="400" fill="#5b6472" text-anchor="end">efetores executam só depois de aprovados no terminal</text>
+</svg>
