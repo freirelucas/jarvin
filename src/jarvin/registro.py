@@ -15,12 +15,12 @@ MODULOS = {
     # Jarvin Riobaldo: funcoes de pesquisa
     "riobaldo-literatura": "jarvin.riobaldo.literatura.servidor",
     "riobaldo-dados": "jarvin.riobaldo.dados_publicos.servidor",
-    # Jarvin da Lida: desenvolvimento do proprio Jarvin
-    "lida-git": "jarvin.lida.git.servidor",
+    # Jarvin Tatarana: desenvolvimento do proprio Jarvin
+    "tatarana-git": "jarvin.tatarana.git.servidor",
 }
 
 MODULOS_JARVIN = {
     "urutu": "Jarvin Urutu-Branco — funções administrativas",
     "riobaldo": "Jarvin Riobaldo — funções de pesquisa",
-    "lida": "Jarvin da Lida — desenvolve e melhora o Jarvin",
+    "tatarana": "Jarvin Tatarana — desenvolve e melhora o Jarvin",
 }

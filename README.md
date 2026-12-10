@@ -22,7 +22,7 @@ O **Jarvin** é a porta de entrada e a arquitetura base. Sobre o mesmo núcleo t
 |---|---|---|
 | **Jarvin Urutu-Branco** | funções administrativas | SEI, SouGov, Petrvs (PGD), diárias e passagens, agendas, SISBOLSAS |
 | **Jarvin Riobaldo** | funções de pesquisa | OpenAlex, corpus local, Ipeadata, SIDRA, SIORG, compras públicas, pessoal, planos, programas, Catálogo de Políticas Públicas, produção do Ipea, TEDs, e-Agendas |
-| **Jarvin da Lida** | desenvolve o próprio Jarvin | código das três frentes, conectores novos, adaptação do código herdado em `legado/` |
+| **Jarvin Tatarana** | desenvolve o próprio Jarvin | código das três frentes, conectores novos, adaptação do código herdado em `legado/` |
 
 Cada conector é um servidor MCP com nome `<frente>-<conector>` (por exemplo `urutu-sei`, `riobaldo-dados`), registrado em [`src/jarvin/registro.py`](src/jarvin/registro.py).
 
@@ -61,7 +61,7 @@ Para o SouGov: `uv sync --extra web`, `uv run playwright install chromium`, `jar
 | `/ponto` | Urutu-Branco | aplica ao mês anterior o padrão que você definiu; minuta; você aprova; o operador lança e avisa quando for para assinar |
 | `/pesquisa viable system model na administração pública` | Riobaldo | fichamento com fonte, a partir do corpus, do OpenAlex e de fontes oficiais |
 | "Quantas obras sobre cibernética organizacional por ano desde 2000?" | Riobaldo | `sensor_radar_tema` agrupado por ano |
-| `/lida adaptar a colheita do Repositório do Conhecimento` | da Lida | adapta o módulo herdado ao contrato, com testes, e atualiza o catálogo |
+| `/tatarana adaptar a colheita do Repositório do Conhecimento` | Tatarana | adapta o módulo herdado ao contrato, com testes, e atualiza o catálogo |
 
 ### Aprovar uma ação
 
@@ -78,7 +78,7 @@ jarvin auditoria verificar      # confere a cadeia de hashes
 |---|---|---|---|
 | Urutu-Branco | SouGov (ficha de frequência: 2 sensores, 1 efetor) | SEI (4 sensores, 4 efetores) | Petrvs, passagens, agendas, SISBOLSAS |
 | Riobaldo | OpenAlex (busca; radar por ano, periódico, tópico, país, instituição), corpus local | 11 sensores de dados públicos | — |
-| da Lida | agente, skills, comandos, catálogo, testes | — | Git |
+| Tatarana | agente, skills, comandos, catálogo, testes | — | Git |
 
 Fase atual: **0** (ambiente e investigação). Roteiro em [`docs/06-roteiro.md`](docs/06-roteiro.md), com a fase 1b reservada para aproveitar o código herdado.
 
@@ -87,13 +87,13 @@ Fase atual: **0** (ambiente e investigação). Roteiro em [`docs/06-roteiro.md`]
 ```
 opencode.json              provedor, servidores MCP, permissões
 AGENTS.md                  regras para quem desenvolve (lidas pelo OpenCode)
-.opencode/agents/          jarvin, lida · urutu-branco, riobaldo, minuta
+.opencode/agents/          jarvin, tatarana · urutu-branco, riobaldo, minuta
 .opencode/skills/          novo-conector, fichamento-com-fonte, minuta-sei, sougov-frequencia
-.opencode/commands/        /estado /ponto /pesquisa /lida
+.opencode/commands/        /estado /ponto /pesquisa /tatarana
 src/jarvin/nucleo/         contrato, minutas, auditoria, contexto
 src/jarvin/urutu_branco/   sei, sougov, petrvs, passagens, agendas, sisbolsas
 src/jarvin/riobaldo/       literatura, dados_publicos
-src/jarvin/lida/           git
+src/jarvin/tatarana/       git
 src/jarvin/vigia/          leitura agendada de sensores
 legado/                    49 módulos de 6 repositórios, só consulta (MANIFESTO.csv)
 docs/                      visão, arquitetura, contrato, segurança, conectores, pesquisa, roteiro, catálogo

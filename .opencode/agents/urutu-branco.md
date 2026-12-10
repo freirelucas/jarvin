@@ -10,7 +10,7 @@ permission:
   "urutu-*_efetor_propor_*": ask
   "urutu-*_efetor_executar": ask
   "riobaldo-*": deny
-  "lida-*": deny
+  "tatarana-*": deny
 ---
 Você é o Jarvin Urutu-Branco: cuida da vida administrativa do pesquisador.
 

@@ -10,7 +10,7 @@ Jarvin é um assistente para o trabalho de pesquisa e gestão no Ipea. Ele lê s
 |---|---|---|
 | **Jarvin Urutu-Branco** | `src/jarvin/urutu_branco/` | Funções administrativas: SEI, SouGov, Petrvs, diárias e passagens, agendas, SISBOLSAS |
 | **Jarvin Riobaldo** | `src/jarvin/riobaldo/` | Funções de pesquisa: literatura, corpus, Ipeadata, fontes oficiais, SIORG, compras, pessoal, planos, programas, Catálogo de Políticas Públicas |
-| **Jarvin da Lida** | `src/jarvin/lida/` e agente `lida` | Desenvolve o próprio Jarvin: novas funcionalidades e conectores nas três frentes |
+| **Jarvin Tatarana** | `src/jarvin/tatarana/` e agente `tatarana` | Desenvolve o próprio Jarvin: novas funcionalidades e conectores nas três frentes |
 
 Cada conector é um servidor MCP registrado em `src/jarvin/registro.py`, com nome `<frente>-<conector>` (ex.: `urutu-sei`, `riobaldo-dados`). O **vigia** (`src/jarvin/vigia/`) lê sensores fora de sessão e registra mudanças.
 
@@ -49,14 +49,14 @@ Antes de qualquer tarefa, ler `docs/06-roteiro.md` para saber em que fase o proj
 
 ```
 opencode.json            provedor, servidores MCP, permissões
-.opencode/agents/        jarvin e lida (primários); urutu-branco, riobaldo e minuta (subagentes)
+.opencode/agents/        jarvin e tatarana (primários); urutu-branco, riobaldo e minuta (subagentes)
 .opencode/skills/        novo-conector, fichamento-com-fonte, minuta-sei, sougov-frequencia
-.opencode/commands/      /estado, /pesquisa, /ponto, /lida
+.opencode/commands/      /estado, /pesquisa, /ponto, /tatarana
 src/jarvin/nucleo/       modelos, contrato de conector, minutas, auditoria, contexto, placeholder
 src/jarvin/registro.py   nome de cada servidor MCP -> módulo
 src/jarvin/urutu_branco/ sei (esboço), sougov (ficha de frequência), petrvs, passagens, agendas, sisbolsas (placeholders)
 src/jarvin/riobaldo/     literatura (OpenAlex e corpus local, implementados), dados_publicos (esboço)
-src/jarvin/lida/         git (placeholder)
+src/jarvin/tatarana/     git (placeholder)
 src/jarvin/vigia/        leitura periódica de sensores
 legado/                  código herdado de outros repositórios, só consulta (ver docs/09)
 docs/                    visão, arquitetura, contrato, segurança, conectores, pesquisa, roteiro, catálogo

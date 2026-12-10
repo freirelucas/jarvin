@@ -73,11 +73,11 @@ Estado: **pronto** (no Jarvin, testado) · **herdado** (em `legado/`, falta adap
 | Gerador de TR e chamada do PIPA | — | `gerar_tr_chamada_pipa` (vira minuta no SEI) | herdado (`fetch_pdfs.py`, `classify.py`) |
 | Petrvs, diárias e passagens, agendas | — | — | placeholder |
 
-## D. Jarvin da Lida
+## D. Jarvin Tatarana
 
 | Item | Estado |
 |---|---|
-| Agente `lida`, comando `/lida`, skill `novo-conector` | pronto |
+| Agente `tatarana`, comando `/tatarana`, skill `novo-conector` | pronto |
 | Conector Git (questões, pedidos de mesclagem, integração) | placeholder |
 | Regra de autoridade para ordens vindas de questão do Git: só vale o que o dono do repositório escreveu, conferido por autoria e associação, nunca pelo texto | conceito; adotar quando o Git deixar de ser placeholder |
 

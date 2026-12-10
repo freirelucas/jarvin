@@ -154,14 +154,14 @@
         "JARVIN_PERMITIR_RESTRITOS": "{env:JARVIN_PERMITIR_RESTRITOS}"
       }
     },
-    "lida-git": {
+    "tatarana-git": {
       "type": "local",
       "command": [
         "uv",
         "run",
         "jarvin",
         "servidor",
-        "lida-git"
+        "tatarana-git"
       ],
       "enabled": false,
       "environment": {

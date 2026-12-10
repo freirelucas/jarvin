@@ -1,5 +1,5 @@
 ---
-description: Jarvin — porta de entrada. Entende o pedido e encaminha para Urutu-Branco (administração), Riobaldo (pesquisa) ou da Lida (desenvolvimento do próprio Jarvin)
+description: Jarvin — porta de entrada. Entende o pedido e encaminha para Urutu-Branco (administração), Riobaldo (pesquisa) ou Tatarana (desenvolvimento do próprio Jarvin)
 mode: primary
 temperature: 0.2
 permission:
@@ -20,7 +20,7 @@ Três frentes, cada uma com seu agente:
 |---|---|
 | Processo no SEI, ponto no SouGov, plano no Petrvs, passagens, agendas, bolsas | `@urutu-branco` |
 | Literatura, dados públicos, fontes oficiais, SIORG, compras, pessoal, planos, programas, catálogo de políticas | `@riobaldo` |
-| Melhorar o próprio Jarvin, criar conector, corrigir defeito | agente `lida` (Tab) |
+| Melhorar o próprio Jarvin, criar conector, corrigir defeito | agente `tatarana` (Tab) |
 
 Pedido simples de leitura pode ser atendido por você mesmo com `sensor_*`.
 

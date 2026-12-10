@@ -18,9 +18,11 @@ O Jarvin é a porta de entrada (o agente `jarvin` entende o pedido e encaminha) 
 |---|---|---|
 | Jarvin Urutu-Branco | funções administrativas | `urutu-sei`, `urutu-sougov`, `urutu-petrvs`, `urutu-passagens`, `urutu-agendas`, `urutu-bolsas` |
 | Jarvin Riobaldo | funções de pesquisa | `riobaldo-literatura`, `riobaldo-dados` |
-| Jarvin da Lida | desenvolve o próprio Jarvin nas três frentes | `lida-git` e agente `lida` |
+| Jarvin Tatarana | desenvolve o próprio Jarvin nas três frentes | `tatarana-git` e agente `tatarana` |
 
 O Riobaldo integra, sempre que possível, o Catálogo de Políticas Públicas do Ipea e as fontes acadêmicas disponíveis como skills, servidores MCP e conectores.
+
+Os três nomes são do protagonista de *Grande Sertão: Veredas*, de João Guimarães Rosa: Riobaldo, o nome do narrador; Tatarana, a alcunha do começo da vida armada; Urutu-Branco, o nome de quando assume a chefia do bando.
 
 ## Vocabulário
 

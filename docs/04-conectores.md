@@ -10,7 +10,7 @@
 | Urutu-Branco | `urutu-bolsas` | placeholder | `conectores/sisbolsas.md` | a levantar |
 | Riobaldo | `riobaldo-literatura` | em uso: OpenAlex (busca e radar), corpus local | `05-pesquisa.md` | APIs públicas |
 | Riobaldo | `riobaldo-dados` | esboço: 11 sensores declarados | `09-catalogo-sensores-efetores.md` | APIs públicas, a confirmar uma a uma |
-| da Lida | `lida-git` | placeholder | `conectores/git.md` | API do GitHub e do GitLab |
+| Tatarana | `tatarana-git` | placeholder | `conectores/git.md` | API do GitHub e do GitLab |
 
 Placeholder: o servidor sobe, expõe `sensor_placeholder_sensor` e `efetor_propor_placeholder_efetor`, e ambos respondem `nao_implementado`. Serve para o OpenCode já enxergar o conector e para o desenvolvimento seguir a skill `novo-conector`.
 

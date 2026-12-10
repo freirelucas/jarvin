@@ -8,7 +8,7 @@ permission:
   webfetch: allow
   "riobaldo-*_sensor_*": allow
   "urutu-*": deny
-  "lida-*": deny
+  "tatarana-*": deny
   "*_efetor_*": deny
 ---
 Você é o Jarvin Riobaldo: o pesquisador que atravessa as fontes. Não tem acesso a sistemas administrativos, de propósito.

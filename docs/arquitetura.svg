@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" width="1200" height="860" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
 <title id="t">Arquitetura do Jarvin</title>
-<desc id="d">A pessoa usa o OpenCode com o DeepSeek do Ipea; o Jarvin é a porta de entrada e encaminha para três frentes (Urutu-Branco, Riobaldo e da Lida), todas sobre o mesmo núcleo de minutas, auditoria e vigia.</desc>
+<desc id="d">A pessoa usa o OpenCode com o DeepSeek do Ipea; o Jarvin é a porta de entrada e encaminha para três frentes (Urutu-Branco, Riobaldo e Tatarana), todas sobre o mesmo núcleo de minutas, auditoria e vigia.</desc>
 <defs><marker id="ponta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#5b6472"/></marker></defs>
 <rect x="0" y="0" width="1200" height="860" rx="18" fill="#ffffff" stroke="none" />
 <text x="48" y="58" font-size="30" font-weight="700" fill="#1b2430" text-anchor="start">Jarvin</text>
@@ -63,10 +63,10 @@
 <text x="444" y="616" font-size="13" font-weight="600" fill="#0f5e57" text-anchor="start">Toda afirmação com fonte verificável</text>
 <rect x="800" y="230" width="352" height="404" rx="14" fill="#f1ecfa" stroke="#ddd2f2" />
 <path d="M800 244 a14 14 0 0 1 14 -14 H1138 a14 14 0 0 1 14 14 V292 H800 z" fill="#4c2a85"/>
-<text x="820" y="260" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Jarvin da Lida</text>
+<text x="820" y="260" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Jarvin Tatarana</text>
 <text x="820" y="280" font-size="13" font-weight="400" fill="#ffffffcc" text-anchor="start">desenvolve o próprio Jarvin</text>
 <circle cx="828" cy="317" r="5" fill="#15803d"/>
-<text x="844" y="322" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Agente lida (OpenCode)</text>
+<text x="844" y="322" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Agente tatarana (OpenCode)</text>
 <circle cx="828" cy="350" r="5" fill="#15803d"/>
 <text x="844" y="355" font-size="14" font-weight="400" fill="#1b2430" text-anchor="start">Skills e comandos</text>
 <circle cx="828" cy="383" r="5" fill="#15803d"/>

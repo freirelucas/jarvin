@@ -23,7 +23,7 @@ Sem a ficha preenchida e aceita pela pessoa, não implementar.
 
 ## 2. Código
 
-Arquivo `src/jarvin/<frente>/<nome>/servidor.py` (frente: `urutu_branco`, `riobaldo` ou `lida`):
+Arquivo `src/jarvin/<frente>/<nome>/servidor.py` (frente: `urutu_branco`, `riobaldo` ou `tatarana`):
 
 ```python
 from jarvin.nucleo.conector import NaoImplementado, ServidorConector
@@ -53,7 +53,7 @@ if __name__ == "__main__":
 
 - Registrar o servidor em `src/jarvin/registro.py` (CLI, vigia e testes leem dali).
 
-- Em `opencode.json`, bloco `<frente>-<nome>` em `mcp` (frente: urutu, riobaldo ou lida) e a entrada correspondente em `src/jarvin/registro.py` com `"enabled": true`.
+- Em `opencode.json`, bloco `<frente>-<nome>` em `mcp` (frente: urutu, riobaldo ou tatarana) e a entrada correspondente em `src/jarvin/registro.py` com `"enabled": true`.
 - Variáveis novas em `.env.exemplo`, sem valor.
 
 ## 4. Testes

@@ -4,7 +4,7 @@
 
 ## Duas formas de uso, uma camada de conectores
 
-1. **Sessão no OpenCode.** A pessoa conversa com o agente `jarvin`, que encaminha para `@urutu-branco`, `@riobaldo` ou o agente `lida`. O OpenCode sobe cada conector como servidor MCP local (`uv run jarvin servidor <nome>`, stdio) e expõe as ferramentas como `jarvin-<conector>_sensor_*` e `jarvin-<conector>_efetor_*`.
+1. **Sessão no OpenCode.** A pessoa conversa com o agente `jarvin`, que encaminha para `@urutu-branco`, `@riobaldo` ou o agente `tatarana`. O OpenCode sobe cada conector como servidor MCP local (`uv run jarvin servidor <nome>`, stdio) e expõe as ferramentas como `<frente>-<conector>_sensor_*` e `<frente>-<conector>_efetor_*`.
 2. **Vigia.** Processo separado (`jarvin vigia rodar`) que importa os mesmos conectores e chama os sensores diretamente, sem passar pelo modelo. Grava eventos em `eventos.jsonl`. Não propõe nem executa efetor.
 
 Os conectores são escritos uma vez e servem às duas formas.

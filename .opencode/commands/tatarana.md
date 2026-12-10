@@ -1,6 +1,6 @@
 ---
-description: Pede ao Jarvin da Lida uma melhoria ou funcionalidade — $ARGUMENTS descreve o que fazer
-agent: lida
+description: Pede ao Jarvin Tatarana uma melhoria ou funcionalidade — $ARGUMENTS descreve o que fazer
+agent: tatarana
 ---
 Melhoria pedida: $ARGUMENTS
 
